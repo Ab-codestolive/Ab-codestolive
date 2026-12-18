@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Abenezer Negash 👋
 
-<!--
-**Ab-codestolive/Ab-codestolive** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software, Web, App & Database Developer · Computer Science Student based in Addis Ababa, Ethiopia.
 
-Here are some ideas to get you started:
+#### What I Build
+- **Web & Frontend** — Responsive interfaces with HTML, CSS, TypeScript, and modern UI craft
+- **Applications & Software** — Practical desktop, web, and mobile-ready applications
+- **Databases** — Structured data modeling, queries, and backend integration
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### Featured Work
+- [sapore-site](https://github.com/Ab-codestolive/sapore-site) — Editorial website for Sapore Italian Restaurant with interactive menu & lightbox
+- [wellness](https://github.com/Ab-codestolive/wellness) — TypeScript application
+- [Book-Store_proj](https://github.com/Ab-codestolive/Book-Store_proj) — Responsive bookstore web application
